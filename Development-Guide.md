@@ -2,8 +2,7 @@
 
 The API Checker library allows checking a rest servlet against a contract written in WADL. The library is meant to be used within a servlet filter a sample servlet filter is in the filter directory.
 
-CLI utilities exist to support the ability to convert a normalized WADL to the CheckerFormat, and from CheckerFormat
-to WADL.
+CLI utilities exist to support the ability to convert a normalized WADL to the CheckerFormat, and from WADL to dot format.
 
 The API Checker library has the following phases to create a validator given a WADL:
 
