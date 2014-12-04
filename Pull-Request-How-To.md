@@ -3,5 +3,5 @@
 3. Rebase to master before you commit.
 4. Squash commits that aren't necessary.
 5. Push your changes to a branch on your fork.
-6. Issue a pull-request **only if** an existing issue for your problem doesn't already exist.
-7. If an existing Issue **does** exist use hub (https://hub.github.com/) to create a pull-request out of the issue:  ```hub pull-request -i <<issueNumber>> -b rackerlabs:master```
+6. Issue a pull-request an existing issue for your problem doesn't already exist.
+7. (NICE TO HAVE) If an existing Issue **does** exist use hub (https://hub.github.com/) to create a pull-request out of the issue:  ```hub pull-request -i <<issueNumber>> -b rackerlabs:master```
